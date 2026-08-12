@@ -1,0 +1,5 @@
+customtkinter>=5.2.0
+pywinusb>=0.3.3
+hidapi>=0.14.0
+jsonschema>=4.0.0
+pynput>=1.7.6
